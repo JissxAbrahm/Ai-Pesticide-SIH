@@ -28,7 +28,7 @@ AgriPrescribe is an end-to-end precision agriculture platform designed to reduce
 
 ---
 
-## ⚡ Quick Start Guide
+## ⚡  Quick Start Guide
 
 ### 1. Run Backend Server
 ```bash
