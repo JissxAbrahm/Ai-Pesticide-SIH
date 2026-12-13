@@ -1,4 +1,4 @@
-# AgriPrescribe 🌿
+# AgriPrescribe  🌿
 ### Smartphone-Assisted Prescription Mapping & Automated Precision Spraying System
 **Smart India Hackathon (SIH) 2026 Prototype**
 
