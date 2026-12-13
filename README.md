@@ -6,7 +6,7 @@ AgriPrescribe is an end-to-end precision agriculture platform designed to reduce
 
 ---
 
-## 🚀 Key Features
+## 🚀  Key Features
 
 1. **Farmer Dashboard**: Real-time overview of field health, connected ESP32 sprayers, and chemical savings metrics.
 2. **AI Plant Disease Diagnosis**: Instant camera capture or image upload -> disease classification, infection severity (`HEALTHY`, `LOW`, `MODERATE`, `HIGH`), and lesion bounding box visualization.
